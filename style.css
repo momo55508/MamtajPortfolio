@@ -546,11 +546,15 @@ body {
         height: 35px;
     }
 
-    .logo {
-        font-size: 18px;
-        text-decoration: none;
-        
-      }
+    .logo,
+.logo:link,
+.logo:visited,
+.logo:hover,
+.logo:active {
+    font-size: 18px;
+    text-decoration: none !important;
+    color: #FFFFFF;
+}
    
     .menu-toggle {
         font-size: 25px;

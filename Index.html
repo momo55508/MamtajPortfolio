@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mamtaj Begum | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  
+
+
+<nav class="navbar">
+
+    
+<a href="#home" class="logo">
+    <img src="images/logo.png" alt="Mamtaj Begum Logo">
+    <span>Mamtaj Begum</span>
+</a>
+
+
+    <button class="menu-toggle" onclick="toggleMenu()">
+        ☰
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+</nav>
+
+bottom<div class="hero" id="home">
+
+        <div class="hero-text">
+
+            <h1>Hello, I'm Mamtaj Begum</h1>
+
+            <h2>Aspiring Web Developer</h2>
+
+            <p>
+                I create modern and beautiful websites.
+                Welcome to my personal portfolio.
+            </p>
+
+            <button onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">
+    View My Projects
+</button>
+
+            <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+    Contact Me
+</button>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="images/profile.jpg" alt="Mamtaj Begum">
+                </div>
+        </div>
+          <section class="about" id="about">
+    <h2>About Me</h2>
+
+    <p>
+        I'm Mamtaj Begum, a Full-Stack Web Developer
+        dedicated to building modern, responsive,
+        and user-friendly web applications.
+    </p>
+
+    <p id="moreText" class="hidden">
+        I specialize in developing seamless front-end
+        experiences and robust back-end solutions
+        that bring ideas to life.
+
+        With a strong focus on clean code, performance,
+        security, and scalability, I aim to create
+        websites that are visually appealing,
+        functional, and reliable.
+
+        I believe every successful project starts
+        with understanding the client's vision
+        and turning it into a practical digital solution.
+
+        My commitment to quality, attention to detail,
+        and continuous improvement drives me
+        to deliver meaningful results.
+
+        Let's build something exceptional together!
+    </p>
+
+    <button id="readMoreBtn" onclick="toggleText()">
+        Read More
+    </button>
+</section>    </div>
+
+    </div>
+  
+  <section class="skills" id="skills">  <h2>My Skills</h2>
+
+    <div class="skills-container">
+        <div class="skill">HTML5</div>
+        <div class="skill">CSS3</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">React.js</div>
+        <div class="skill">Node.js</div>
+        <div class="skill">Express.js</div>
+        <div class="skill">MongoDB</div>
+        <div class="skill">Git & GitHub</div>
+    </div>
+</section>
+<script>
+function toggleText() {
+    const moreText = document.getElementById("moreText");
+    const btn = document.getElementById("readMoreBtn");
+
+    if (moreText.classList.contains("hidden")) {
+        moreText.classList.remove("hidden");
+        btn.innerText = "Read Less";
+    } else {
+        moreText.classList.add("hidden");
+        btn.innerText = "Read More";
+    }
+}
+</script>
+
+  <section class="projects" id="projects">
+    <h2>My Projects</h2>
+
+    <div class="projects-container">
+
+        <div class="project-card">
+            <h3>Personal Portfolio</h3>
+            <p>A modern and responsive personal portfolio website.</p>
+            <a href="#">View Project</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Restaurant Website</h3>
+            <p>A beautiful website for a modern restaurant.</p>
+            <a href="#">View Project</a>
+        </div>
+
+        <div class="project-card">
+            <h3>E-commerce Website</h3>
+            <p>An online shopping website with a clean design.</p>
+            <a href="#">View Project</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Online Learning Website</h3>
+            <p>A platform for online courses and learning.</p>
+            <a href="#">View Project</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Appointment Booking Website</h3>
+            <p>A simple and user-friendly appointment booking platform.</p>
+            <a href="#">View Project</a>
+        </div>
+      <div class="project-card">
+    <h3>Travel & Tourism Website</h3>
+    <p>A modern travel website featuring destinations, tour packages and booking options.</p>
+    <a href="#">View Project</a>
+</div>
+
+    </div>
+</section>
+ <section class="services" id="services">
+    <h2>My Services</h2>
+
+    <div class="services-container">
+
+        <div class="service-card">
+            <h3>Web Design</h3>
+            <p>Modern, responsive and attractive website designs.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Frontend Development</h3>
+            <p>Interactive and user-friendly interfaces using modern technologies.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Backend Development</h3>
+            <p>Secure server-side applications and database solutions.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Full-Stack Development</h3>
+            <p>Complete web applications with frontend and backend functionality.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>E-commerce Development</h3>
+            <p>Functional online stores with shopping and product management features.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Website Maintenance</h3>
+            <p>Website updates, bug fixes and performance improvements.</p>
+        </div>
+
+    </div>
+</section> 
+
+<section class="contact" id="contact">
+
+    <h2>Contact Me</h2>
+
+    <p class="contact-intro">
+        Have a project in mind?
+        Let's work together!
+    </p>
+
+    <div class="contact-info">
+
+        <p>
+            <strong>Email:</strong>
+           momotaj.nu@gmail.com
+        </p>
+
+        <p>
+            <strong>WhatsApp:</strong>
+            +880 1820998993
+        </p>
+
+        <p>
+            <strong>Mobile:</strong>
+            +880 1820998993
+        </p>
+
+    </div>
+
+    <form class="contact-form">
+
+        <input type="text"
+        placeholder="Your Name" required>
+
+        <input type="email"
+        placeholder="Your Email" required>
+
+        <textarea
+        placeholder="Your Message"
+        rows="5" required></textarea>
+
+        <button type="submit">
+            Send Message
+        </button>
+
+    </form>
+
+</section>
+<script>
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+}
+
+document.querySelectorAll(".nav-links a").forEach(function(link) {
+    link.addEventListener("click", function() {
+        document.getElementById("navLinks").classList.remove("active");
+    });
+});
+</script>
+
+<footer class="footer">
+    <p>© 2026 Mamtaj Begum. All Rights Reserved.</p>
+
+    <div class="social-links">
+        <a href="#" target="_blank">Facebook</a>
+        <a href="#" target="_blank">LinkedIn</a>
+        <a href="#" target="_blank">GitHub</a>
+    </div>
+
+    <a href="#home" class="back-to-top">Back to Top ↑</a>
+</footer>
+
+  
+</body>
+</html>
